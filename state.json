@@ -1,13 +1,11 @@
 {
   "last_replacement_ts": 1798310795.209936,
-  "replacements_1h": [
-    1798310795.209936
-  ],
+  "replacements_1h": [],
   "replacements_24h": [
     1798310795.209936
   ],
-  "last_published_ts": 1798312355.0113654,
-  "last_published_hash": "ebfc06ee7fcce90e",
+  "last_published_ts": 1798315123.1129956,
+  "last_published_hash": "27400e67ce248e5b",
   "last_mode": 3,
   "first_start_ts": 1798045890.9887562,
   "last_pool_check_ts": 1798048583.7149038
